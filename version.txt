@@ -1,3 +1,3 @@
 versionName=1.7.1
-versionCode=1263
-note=日志写盘改为合并写盘并按条数滚动；首页仪表盘读取移出主线程；Activity 显示去重；配置数值差异不再误报。
+versionCode=1264
+note=限时游戏位「厂商=无适配」降噪：未登记厂商协议的 appId 只记一行结论，不再每轮打三段响应 dump。
