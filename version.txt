@@ -1,3 +1,3 @@
 versionName=1.7.1
-versionCode=1264
-note=限时游戏位「厂商=无适配」降噪：未登记厂商协议的 appId 只记一行结论，不再每轮打三段响应 dump。
+versionCode=1265
+note=下线已结束的小鸡大厨；厂商S2S复查窗口拉到50s；aslk Token 按账号隔离；金豆乐园未推进时补发；会员任务列表复用同一轮缓存。
